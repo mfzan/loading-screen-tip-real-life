@@ -8,8 +8,8 @@ Writes one loading-screen tip for surviving everyday adult life to
 import os
 
 TIP = (
-    "Tip: Pressing 'Remind Me Tomorrow' does not skip the boss fight; "
-    "it only schedules it for when your health bar is lower."
+    "Tip: 'Remind Me Tomorrow' doesn't skip the boss fight — "
+    "it reschedules it for when your health bar is lower."
 )
 
 
